@@ -1,0 +1,17 @@
+a:hover {
+    color: limegreen;
+}
+
+h1+p {
+    font-weight: bold;
+    color: darkred;
+}
+
+.destaque strong {
+    color: red;
+}
+
+.destaque,
+p {
+    font-weight: bold;
+}
